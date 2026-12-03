@@ -20,7 +20,7 @@ Backend Development • Cloud Computing • AI/ML • Full Stack Development
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm a second-year Computer Science Engineering student at
 KLH University, Bachupally, passionate about building
@@ -30,12 +30,12 @@ I love exploring new technologies, experimenting with
 different tech stacks, and turning ideas into working
 applications.
 
-- 🚀 Interested in building large-scale, real-world projects
-- ⚙️ Exploring backend engineering and full-stack development
-- ☁️ Learning cloud computing and AWS
-- 🧠 Exploring AI/ML and intelligent software systems
-- 💡 Passionate about innovation and creative problem-solving
-- 🎨 Also interested in editing, visual design and creativity
+-  Interested in building large-scale, real-world projects
+-  Exploring backend engineering and full-stack development
+-  Learning cloud computing and AWS
+-  Exploring AI/ML and intelligent software systems
+-  Passionate about innovation and creative problem-solving
+-  Also interested in editing, visual design and creativity
 
 I believe in learning by building, experimenting, and
 continuously improving.
@@ -130,7 +130,7 @@ AI-assisted ticket handling and support workflows.
 
 ---
 
-## 🎯 My Vision
+##  My Vision
 
 My goal is to become a developer capable of designing
 and building complete, scalable software systems.
