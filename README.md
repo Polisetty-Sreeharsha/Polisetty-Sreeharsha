@@ -118,15 +118,7 @@ AI-assisted ticket handling and support workflows.
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Polisetty-Sreeharsha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Polisetty-Sreeharsha&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-</div>
 
 ---
 
